@@ -18,7 +18,9 @@
   border-radius: 0.2em;
   box-shadow: var(--shadow);
   color: var(--ink);
-  font-family: var(--font-geist-mono), "Courier New", monospace;
+  /* 標楷體(中英數一致)。用電腦內建字型:Windows = DFKai-SB(標楷體)、
+     macOS = BiauKai / Kaiti TC;都沒有才退回一般襯線字。 */
+  font-family: "DFKai-SB", "標楷體", "BiauKai", "BiauKaiTC", "Kaiti TC", serif;
   display: flex;
   overflow: hidden;
 }
@@ -178,7 +180,7 @@
 
 /* 空白列高度由 .mTable tbody tr 統一控制(見上)。 */
 
-/* 欄寬(表格寬約 209mm;品項字為等寬字,半形一字約 2.5mm,左右內距合計約 3.4mm):
+/* 欄寬(表格寬約 209mm;以下字數以舊等寬字型半形約 2.5mm 估算,標楷體半形較窄、只會放得更多,左右內距合計約 3.4mm):
    品名 28% ≈ 22 字、材質 15% ≈ 11 字、尺寸 32% ≈ 25 字(含「切角X4」也不換行)、
    片數/重量各 8% ≈ 5 位數、備註 9%(原 15% 的 3/5)。 */
 .mcName {
